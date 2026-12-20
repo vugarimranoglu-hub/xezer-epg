@@ -4,63 +4,6 @@
     <display-name lang="az">Xəzər TV</display-name>
     <display-name>Xezer TV</display-name>
   </channel>
-  <programme start="20261219231500 +0400" stop="20261220010000 +0400" channel="XezerTV.az">
-    <title lang="az">FƏLİDƏN DOĞRU XƏBƏR - TƏKRAR</title>
-  </programme>
-  <programme start="20261220010000 +0400" stop="20261220070000 +0400" channel="XezerTV.az">
-    <title lang="az">BƏDİİ FİLM</title>
-  </programme>
-  <programme start="20261220070000 +0400" stop="20261220080000 +0400" channel="XezerTV.az">
-    <title lang="az">GƏZMƏYƏ VƏTƏN YAXŞI - TƏKRAR</title>
-  </programme>
-  <programme start="20261220080000 +0400" stop="20261220085000 +0400" channel="XezerTV.az">
-    <title lang="az">BUĞLAMA - TƏKRAR</title>
-  </programme>
-  <programme start="20261220085000 +0400" stop="20261220094500 +0400" channel="XezerTV.az">
-    <title lang="az">BİZİM ELTİLƏR - TƏKRAR</title>
-  </programme>
-  <programme start="20261220094500 +0400" stop="20261220110000 +0400" channel="XezerTV.az">
-    <title lang="az">HƏKİMSƏN</title>
-  </programme>
-  <programme start="20261220110000 +0400" stop="20261220120000 +0400" channel="XezerTV.az">
-    <title lang="az">HƏYATIN DADI - TƏKRAR</title>
-  </programme>
-  <programme start="20261220120000 +0400" stop="20261220123000 +0400" channel="XezerTV.az">
-    <title lang="az">KƏND HƏYATI</title>
-  </programme>
-  <programme start="20261220123000 +0400" stop="20261220140000 +0400" channel="XezerTV.az">
-    <title lang="az">BAĞ HAVASI - TƏKRAR</title>
-  </programme>
-  <programme start="20261220140000 +0400" stop="20261220141500 +0400" channel="XezerTV.az">
-    <title lang="az">XƏZƏR XƏBƏR</title>
-  </programme>
-  <programme start="20261220141500 +0400" stop="20261220150000 +0400" channel="XezerTV.az">
-    <title lang="az">YOL ADAMI - YENİ</title>
-  </programme>
-  <programme start="20261220150000 +0400" stop="20261220160000 +0400" channel="XezerTV.az">
-    <title lang="az">KOMEDİXANA - TƏKRAR</title>
-  </programme>
-  <programme start="20261220160000 +0400" stop="20261220170000 +0400" channel="XezerTV.az">
-    <title lang="az">BAKI GÜNDƏLİYİ - TƏKRAR</title>
-  </programme>
-  <programme start="20261220170000 +0400" stop="20261220180000 +0400" channel="XezerTV.az">
-    <title lang="az">ƏNƏNƏ BOĞÇASI - YENİ</title>
-  </programme>
-  <programme start="20261220180000 +0400" stop="20261220194500 +0400" channel="XezerTV.az">
-    <title lang="az">EVDƏKİLƏRƏ SALAM - TƏKRAR</title>
-  </programme>
-  <programme start="20261220194500 +0400" stop="20261220200000 +0400" channel="XezerTV.az">
-    <title lang="az">AZƏRLOTEREYA - CANLI</title>
-  </programme>
-  <programme start="20261220200000 +0400" stop="20261220210000 +0400" channel="XezerTV.az">
-    <title lang="az">ZARAFAT BİR YANA - TƏKRAR</title>
-  </programme>
-  <programme start="20261220210000 +0400" stop="20261220220000 +0400" channel="XezerTV.az">
-    <title lang="az">XƏZƏR XƏBƏR</title>
-  </programme>
-  <programme start="20261220220000 +0400" stop="20261220231500 +0400" channel="XezerTV.az">
-    <title lang="az">KOMEDİXANA</title>
-  </programme>
   <programme start="20261220231500 +0400" stop="20261221001500 +0400" channel="XezerTV.az">
     <title lang="az">FƏLİDƏN DOĞRU XƏBƏR - TƏKRAR</title>
   </programme>
@@ -747,5 +690,44 @@
   </programme>
   <programme start="20270103231500 +0400" stop="20270104001500 +0400" channel="XezerTV.az">
     <title lang="az">FƏLİDƏN DOĞRU XƏBƏR - TƏKRAR</title>
+  </programme>
+  <programme start="20270104001500 +0400" stop="20270104011500 +0400" channel="XezerTV.az">
+    <title lang="az">BƏDİİ FİLM</title>
+  </programme>
+  <programme start="20270104070000 +0400" stop="20270104100000 +0400" channel="XezerTV.az">
+    <title lang="az">XƏBƏR ERTƏSİ - CANLI</title>
+  </programme>
+  <programme start="20270104100000 +0400" stop="20270104123000 +0400" channel="XezerTV.az">
+    <title lang="az">İNCƏ SƏHƏR - CANLI</title>
+  </programme>
+  <programme start="20270104123000 +0400" stop="20270104131500 +0400" channel="XezerTV.az">
+    <title lang="az">KOMEDİXANA - TƏKRAR</title>
+  </programme>
+  <programme start="20270104131500 +0400" stop="20270104140000 +0400" channel="XezerTV.az">
+    <title lang="az">ÜMİDLƏ YAŞA - CANLI</title>
+  </programme>
+  <programme start="20270104140000 +0400" stop="20270104142000 +0400" channel="XezerTV.az">
+    <title lang="az">XƏZƏR XƏBƏR</title>
+  </programme>
+  <programme start="20270104142000 +0400" stop="20270104160000 +0400" channel="XezerTV.az">
+    <title lang="az">QONAQCANLI - CANLI</title>
+  </programme>
+  <programme start="20270104160000 +0400" stop="20270104180000 +0400" channel="XezerTV.az">
+    <title lang="az">TƏSİR DAİRƏSİ - CANLI</title>
+  </programme>
+  <programme start="20270104180000 +0400" stop="20270104182000 +0400" channel="XezerTV.az">
+    <title lang="az">XƏZƏR XƏBƏR</title>
+  </programme>
+  <programme start="20270104182000 +0400" stop="20270104210000 +0400" channel="XezerTV.az">
+    <title lang="az">XƏZƏR AXŞAMI - CANLI</title>
+  </programme>
+  <programme start="20270104210000 +0400" stop="20270104220000 +0400" channel="XezerTV.az">
+    <title lang="az">XƏZƏR XƏBƏR</title>
+  </programme>
+  <programme start="20270104220000 +0400" stop="20270104230000 +0400" channel="XezerTV.az">
+    <title lang="az">SERİAL - XƏYANƏT - YENİ</title>
+  </programme>
+  <programme start="20270104230000 +0400" stop="20270105000000 +0400" channel="XezerTV.az">
+    <title lang="az">SERİAL - QARDAŞ ANDI</title>
   </programme>
 </tv>
